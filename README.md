@@ -99,13 +99,13 @@ TAGS directx repair, d3dx9_43.dll missing, xinput1_3.dll, directx fix windows 11
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://anevrusqoui.peltruno.top/)** |
+| **Direct link** | **[Link](https://nitlyaxtkzg.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://anevrusqoui.peltruno.top/)** in your browser
+1. Open **[Download](https://nitlyaxtkzg.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
